@@ -19,4 +19,4 @@
 6. Permissions
 7. Default files
    - config.yml
-8. Code Formatter
+8. [Code Formatter](https://github.com/knighthat/NoobHelper/wiki/Code-Formatter)
