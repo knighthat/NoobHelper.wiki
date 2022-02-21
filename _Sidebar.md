@@ -1,4 +1,4 @@
-<p>
+<p align="center">
   <a href="https://www.spigotmc.org/resources/noob-helper-smart-harvest-faster-leaves-decay-trash-bin-etc.99419/">
     <img src="https://i.ibb.co/xgLfMJd/Icon.png" alt="Icon" border="0" width="64" height="64">
   </a>
