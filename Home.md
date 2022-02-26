@@ -70,7 +70,9 @@ Feel free to click on what ever feature's banner to learn more about it.
 
 
 <p align="center">
+  <a href="https://github.com/knighthat/NoobHelper/wiki/Available-commands">
   <img src="https://i.ibb.co/98NHjRQ/Commands.png" alt="Commands" border="0">
+  </a>
 </p>
 
 ---
