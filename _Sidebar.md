@@ -13,7 +13,7 @@
    - Equipment Reload
    - Trash Bin
    - Death Chest
-5. [Commands](https://github.com/knighthat/NoobHelper/wiki/COMMANDS)
+5. [Commands](https://github.com/knighthat/NoobHelper/wiki/Available-commands)
    - [reload](https://github.com/knighthat/NoobHelper/wiki/Available-commands#lostitems)
    - [lostitems](https://github.com/knighthat/NoobHelper/wiki/Available-commands#reload)
 6. **Permissions**
