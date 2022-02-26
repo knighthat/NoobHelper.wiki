@@ -4,19 +4,19 @@
   </a>
 <p>
 
-1. [Home Page](https://github.com/knighthat/NoobHelper/wiki/)
-2. How to install
-3. Requirements
-4. Features
+1. [***Home Page***](https://github.com/knighthat/NoobHelper/wiki/)
+2. **How to install**
+3. **Requirements**
+4. **Features**
    - Break Assistant
    - Fast Leaf Decay
    - Equipment Reload
    - Trash Bin
    - Death Chest
-5. Commands
-   - reload
-   - lostitems
-6. Permissions
-7. Default files
+5. [Commands](https://github.com/knighthat/NoobHelper/wiki/COMMANDS)
+   - [reload](https://github.com/knighthat/NoobHelper/wiki/Available-commands#lostitems)
+   - [lostitems](https://github.com/knighthat/NoobHelper/wiki/Available-commands#reload)
+6. **Permissions**
+7. **Default files**
    - config.yml
-8. [Code Formatter](https://github.com/knighthat/NoobHelper/wiki/Code-Formatter)
+8. **Code Formatter**
