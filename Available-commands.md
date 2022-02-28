@@ -23,11 +23,11 @@ container_title: "%player%'s inventory at &4&lX:%x% Y:%y% Z:%z%"
 This one is the title (or the name of the inventory) shows up when plugin finds a nearest death chest belongs to the play executed this command.\
 
 > Available placeholders\
-%x% - Shows location at X\
-%y% - Shows location at Y\
-%z% - Shows location at Z\
-%player% - Shows player's registered name\
-%display% - Shows player's nickname
+`%x%` - Shows location at X\
+`%y%` - Shows location at Y\
+`%z%` - Shows location at Z\
+`%player%` - Shows player's registered name\
+`%display%` - Shows player's nickname
 
 ```YAML
 exp_bottle_name: "&eExp: &a%exp%"
@@ -46,9 +46,9 @@ Is the return message if there is no chest was found by the plugin.\
 It happens if player neither didn't die after the plugin was added, or they did die but didn't have permission `noobhelper.death_chest` to save inventory.
 
 ## Tips
-Command can be added one more argument to become `/noobhelper lostitems [id]` with ***`[id]`*** being the location of the chest to show the items contained inside the chest directly.\  
+Command can be added one more argument to become `/noobhelper lostitems [id]` with **`[id]`** being the location of the chest to show the items contained inside the chest directly.
 
-***`[id]`*** can be obtained by accessing [***deathchests***](https://github.com/knighthat/NoobHelper/blob/master/deathchests) file located inside the plugin's folder. Any kind of text editor application can be used to read these file.
+**`[id]`** can be obtained by accessing [***deathchests***](https://github.com/knighthat/NoobHelper/blob/master/deathchests) file located inside the plugin's folder. Any kind of text editor application can be used to read these file.
 
 <p align="center">
   <img src="https://i.ibb.co/4jhPgwr/Death-Chest-Hierarchy.png" alt="Death-Chest-Hierarchy" border="0" height=400>
@@ -62,9 +62,9 @@ Command can be added one more argument to become `/noobhelper lostitems [id]` wi
       - ***`[id]`***
         - [data]
  
-When player dies, ***`[id]`*** will be created and stuffed with datas. You can change items and location here but I do recommend **NOT** to do so.
+When player dies, *`[id]`* will be created and stuffed with datas. You can change items and location here but I do recommend **NOT** to do so.
  
-If you give player this ***`[id]`***. That player will be able to locate the chest under one condition: **the chest must belong to player**
+If you give player this *`[id]`*. That player will be able to locate the chest under one condition: **the chest must belong to player**
 
 ---
 
@@ -90,5 +90,5 @@ Message can changed inside [***config.yml***](https://github.com/knighthat/NoobH
 </p>
 
 > Available placeholder\
-%player% - Shows player's registered name
-%display% - Shows player's nickname
+`%player%` - Shows player's registered name\
+`%display%` - Shows player's nickname
