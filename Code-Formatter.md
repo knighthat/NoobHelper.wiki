@@ -1,3 +1,34 @@
+# What's included
+So basically I did some modifications to default settings in order to make it better to read (at least for me).
+
+## Class
+I like class's brackets to be under its name to that just in case that I want to extend the class from another class or I want to implement it from other interfaces I don't have to click between the class declaration and open bracket.
+
+<p align="center">
+  <img src="https://i.ibb.co/khYKVch/Class-Declaration.png" alt="Class-Declaration" border="0">
+</p>
+
+## Function
+To make things easier to read, I made one line code stays in one line unless it exceeds the number of characters that are allowed on one 
+
+<p align="center">
+  <img src="https://i.ibb.co/NFBVkGX/One-Line-Function.png" alt="One-Line-Function" border="0">
+</p>
+
+Further more, you can't expect to fit everything inside without leaving it some space, right? Yes, I also added some spaces to make the condition(s) stay away from the function's brackets
+
+<p align="center">
+  <img src="https://i.ibb.co/9wk8kk1/Spaces.png" alt="Spaces" border="0">
+</p>
+
+Look at the for loop condition above, it so easy to indentify where the brackets belong to.
+
+<p align="center">
+
+</p>
+
+
+# Get the settings
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <profiles version="21">
