@@ -5,7 +5,7 @@ You know, there a feature to let player see where's the closest death chest. All
 There is no permission required for this since they required to have `noobhelper.deathchest` to create one chest in the first place
 
 <p align="center">
-  <img src="https://i.ibb.co/zP6zj53/Lostitems.gif" alt="Lostitems" border="0">
+  <img src="https://i.ibb.co/XF9qSKF/lostitems-command.gif" alt="lostitems-command" border="0">
 </p>
 
 Of course it is modifiable when it comes to my plugin. Here is that you need to look into if you want to tweak a few lines
@@ -74,7 +74,7 @@ Simply apply any changes made inside files.
 permission: _noobheler.command.reload_
 
 <p align="center">
-  <img src="https://i.ibb.co/F5rJLSy/Reload-Command.gif" alt="Reload-Command" border="0">
+  <img src="https://i.ibb.co/XJkfKKB/reload-command.gif" alt="reload-command" border="0">
 </p>
 
 When a player execute this command, console will return a warning to notify.
@@ -92,3 +92,37 @@ Message can changed inside [***config.yml***](https://github.com/knighthat/NoobH
 > Available placeholder\
 `%player%` - Shows player's registered name\
 `%display%` - Shows player's nickname
+
+# DELETECHEST
+Allows operator to delete a certain chest to release spaces
+> `/noobhelper deletechest [id]`\
+permission: _noobhelper.command.reload_
+
+<p align="center">
+  <img src="https://i.ibb.co/sbxPYv1/deletechest-command.gif" alt="deletechest-command" border="0">
+</p>
+
+There is a confirm command and a countdown clock to prevent operator from accidentally delete a chest.\
+Everything from countdown time to messages can be changed inside [***config.yml***](https://github.com/knighthat/NoobHelper/blob/master/config.yml) at
+
+<p align="center">
+  <img src="https://i.ibb.co/rsfx75d/Delete-Chest-Config.png" alt="Delete-Chest-Config" border="0">
+</p>
+
+Here is how it works after player executes command:
+```YAMl
+confirm_message: "&fPlease type &6/noobhelper deletechest confirm &fin &c%sec% seconds &fto delete this chest."
+```
+Returns this line once somebody executes command
+```YAML
+chest_deleted: "&aA death chest at &c&lX:%x% Y:%y% Z:%z% &ahas been removed!"
+```
+If confirmation issues within `countdown`
+```YAML
+timeout_message: "&4Timeout! &cPlease try again."
+```
+If not!
+```YAML
+missing_argument: "/noobhelper deletechest [id]"
+```
+If command stops at `/noobhelper deletechest`
