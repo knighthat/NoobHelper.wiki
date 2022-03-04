@@ -70,6 +70,15 @@ Configuration for this feature is pretty easy too, here's what you got:
 `slowness: 1` is how long plugin has to wait before remove the leaf (counts by ticks which 20 ticks is one second in real life)
 `add_effect: true` allows particles and sound to be played on each leaf gets decayed.
 
+# Smart Harvest
+No more break the crops then plant it back again. Simply just right-click on the crop that is harvestable and you're good to go! No more re-planting
+
+<p align="center">
+  <img src="https://i.ibb.co/b3K1PD3/Smart-Harvest.gif" alt="Smart-Harvest" border="0">
+</p>
+
+> Requires permission: _noobhelper.smart_harvest_ 
+
 # Equipment Reload
 This is one of the most useful features in my plugin.
 > Imagine you're going into a cave, mining desperately and BOOM, your tool just broke itself. What are you gonna do now, oh, you open inventory to bring the same tool to the same slot before. And BOOM, creeper blew you up. It sucks, right? Yes, but no more. Equipment Reload here to rescue.
