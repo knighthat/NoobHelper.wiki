@@ -26,43 +26,54 @@ JVM <b>11</b> and above<br>
 </p>
 
 <p align="center">
-List of all available features packed inside this plugin.<br>
-Feel free to click on what ever feature's banner to learn more about it.
+  List of all available features packed inside this plugin.<br>
+  Feel free to click on what ever feature's banner to learn more about it.
 </p>
 
 
 
 <p align="center">
+  <a href="https://github.com/knighthat/NoobHelper/wiki/Included-Features#break-asisstant">
     <img src="https://i.ibb.co/fMb2KFg/Break-Assistant.png" alt="Break-Assistant" border="0">
+  </a>
 </p>
 
 
 <p align="center">
+  <a href="https://github.com/knighthat/NoobHelper/wiki/Included-Features#fast-leaf-decay">
     <img src="https://i.ibb.co/cDszbPH/Fast-Leaf-Decay.png" alt="Fast-Leaf-Decay" border="0">
+  </a>
 </p>
 
 
 
 <p align="center">
+  <a href="https://github.com/knighthat/NoobHelper/wiki/Included-Features#smart-harvest">
     <img src="https://i.ibb.co/378TsFC/Smart-Harvest.png" alt="Smart-Harvest" border="0">
+  </a>
 </p>
 
 
 
 <p align="center">
+  <a href="https://github.com/knighthat/NoobHelper/wiki/Included-Features#equipment-reload">
     <img src="https://i.ibb.co/XzS2Fz0/Equipment-Reload.png" alt="Equipment-Reload" border="0">
+  </a>
 </p>
 
 
 
 <p align="center">
+  <a href="https://github.com/knighthat/NoobHelper/wiki/Included-Features#trash-bin">
     <img src="https://i.ibb.co/J7yVstF/TrashBin.png" alt="TrashBin" border="0">
 </p>
 
 
 
 <p align="center">
-    <img src="https://i.ibb.co/cJ20dPp/Death-Chest.png" alt="Death-Chest" border="0">
+  <a href="https://github.com/knighthat/NoobHelper/wiki/Included-Features#death-chest">
+    <img src="https://i.ibb.co/cJ20dPp/Death-Chest.png" alt="Death-Chest" border="0">  
+  </a>
 </p>
 
 ---
