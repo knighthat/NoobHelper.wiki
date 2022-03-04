@@ -105,7 +105,7 @@ decline_material: RED_STAINED_GLASS_PANE
 ```
 These are material used to show inside the menu. More [**HERE**](https://papermc.io/javadocs/paper/1.18/org/bukkit/Material.html)
 
-# DEATH CHEST
+# Death Chest
 > permission: _noobhelper.death_chest_
 <p align="center">
   <b>
