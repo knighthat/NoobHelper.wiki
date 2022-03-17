@@ -1,4 +1,4 @@
-# Break Asisstant
+# Break Assistant
 Are you tired with mining block by block? If you do, this feature is all you need.
 
 <p align="center">
@@ -19,7 +19,7 @@ requirements:
   permission: false
   survival_mode: true
 ```
-These are some basic requirements to execute Break Assistant. If `sneaking` is true then player have to hold whatevery key to go into couch mode.\
+These are some basic requirements to execute Break Assistant. If `sneaking` is true then player have to hold whatever key to go into couch mode.\
 If you want player has to have permission `noobhelper.break_assistant` in order to perform this action, just change the false at `permission: false` to true and reload plugin and that's it.\
 Currently, `survival_mode` is the only option you can turn on because I don't see any other game modes except **Survival** and **Creative** that allow player to break blocks. And since Creative Mode can cause so many problem if player accidentally break a block when this feature is turned on, so I decided to add this switch to prevent that from happening.
 
@@ -36,7 +36,7 @@ food_consumption:
 ```
 Just like Minecraft Vanilla, you mine a certain number of block, you'll get hungry. If you want to keep this mechanism go on and on, leave the `enabled` on true, otherwise, turn it of.\
 Plugin will decide whether or not to take away one food unit in the food bar if the condition of `rate` is met.\
-For example, `rate: 0.1` means that player will lose 1/10 food bar for every block the plugin mines. And consump a total of 1 food bar every 10 blocks are mined by the plugin.
+For example, `rate: 0.1` means that player will lose 1/10 food bar for every block the plugin mines. And consume a total of 1 food bar every 10 blocks are mined by the plugin.
 ```YAML
 apply_damage: true
 ```
@@ -71,13 +71,22 @@ Configuration for this feature is pretty easy too, here's what you got:
 `add_effect: true` allows particles and sound to be played on each leaf gets decayed.
 
 # Smart Harvest
-No more break the crops then plant it back again. Simply just right-click on the crop that is harvestable and you're good to go! No more re-planting
+> Requires permission: _noobhelper.smart_harvest_ 
+
+No more break the crops then plant it back again. Simply just right-click on the crop that is able to be harvest and you're good to go! No more re-planting
 
 <p align="center">
   <img src="https://i.ibb.co/b3K1PD3/Smart-Harvest.gif" alt="Smart-Harvest" border="0">
 </p>
 
-> Requires permission: _noobhelper.smart_harvest_ 
+Special tools can be specified inside [***config.yml***](https://github.com/knighthat/NoobHelper/blob/master/config.yml) under smart_harvest#special_tools.
+
+<p align="center">  
+  <img src="https://i.ibb.co/1XNDpFz/Smart-Harvest-Special-Tool.png" alt="Smart-Harvest-Special-Tool" border="0">
+</p>
+
+To point a specific tool, such as a hoe made of wood, type in **_WOODEN_HOE_**. To accept every material of a hoe, type in **_HOE_**.
+
 
 # Equipment Reload
 This is one of the most useful features in my plugin.
@@ -89,9 +98,34 @@ This is one of the most useful features in my plugin.
 
 Tool Reload will do everything for you after your tool break, which include checking inventory for the same item -> bring it to the slot where the last one broken without you to do anything, not mention it's lightning fast.
 
-<p align="center">
-  <b>*Other items besides Tools such as Weapons, Armors are also replacable as well</b>
-</p>
+Replaceable items will be divided into 4 types:
+```YAML
+weapon class contains:
+  - BOW
+  - SWORD
+  - TRIDENT
+  - CROSSBOW
+```
+
+```YAML
+armoor class contains:
+  - HELMET
+  - CHESTPLATE
+  - LEGGINGS
+  - BOOTS
+```
+
+```YAML
+shield class contains:
+  - SHIELD
+```
+
+```YAML
+tool class contains:
+  - TOTEM_OF_UNDYING
+  - Every breakable items haven't listed above.
+```
+ 
  
 # Trash Bin
 Your server constantly filling with trash? You can't really destroy [Netherite Items](https://minecraft.fandom.com/wiki/Netherite)? Here comes another feature to help you with it.
@@ -100,7 +134,7 @@ Your server constantly filling with trash? You can't really destroy [Netherite I
   <img src="https://i.ibb.co/6nTFZsQ/TrashBin.gif" alt="TrashBin" border="0">
 </p>
 
-Once items are loaded inside the container and player turn the container off, a confirmation menu will pop-up asking if player is sure with items being deleted. `Yes` button makes sure them gone, `No` will return everthing back to owner's inventory.
+Once items are loaded inside the container and player turn the container off, a confirmation menu will pop-up asking if player is sure with items being deleted. `Yes` button makes sure they will be gone, `No` will return everything back to owner's inventory.
 
 <p align="center">
   <img src="https://i.ibb.co/kHqDmWt/Trash-Bin-Confirmation-Menu-Config.png" alt="Trash-Bin-Confirmation-Menu-Config" border="0">
@@ -119,7 +153,7 @@ These are material used to show inside the menu. More [**HERE**](https://papermc
 <p align="center">
   <b>
     BEST FEATURE IN THIS PLUGIN SO FAR!<br>
-    In the future, there will be a seperate plugin for this feature ONLY,   where advanced optimization and sub-features are stuffed in it. Be ready!
+    In the future, there will be a separate plugin for this feature ONLY,   where advanced optimization and sub-features are stuffed in it. Be ready!
   </b>
 </p>
 
@@ -148,3 +182,34 @@ Looks scary, isn't it? But no worries, they're just messages (mostly) so leave i
 content_message: "&2Click %&b&l[HERE]% &2to review your lost items"
 ```
 This line very special since the `%[HERE]%` will be replaced by a special button. **HOWEVER**, the text will be kept. Thus, use it wisely!
+
+# GUI Shortcuts
+It's very frustrating carrying all the necessary utility blocks to use it in the time of need. Such a waste of space, right?\
+Here goes one command to sort it all out for ya.
+<details><summary>Examples</summary>
+
+  <p align="center">
+    <img src="https://i.ibb.co/nDd6wfp/Stonecutter-Command.gif" alt="Stonecutter-Command" border="0">
+  
+    <img src="https://i.ibb.co/kQd6DKR/Smithing-Table-Command.gif" alt="Smithing-Table-Command" border="0">
+  
+    <img src="https://i.ibb.co/mX9hpkH/Loom-Command.gif" alt="Loom-Command" border="0">
+  
+    <img src="https://i.ibb.co/5MWM431/Grindstone-Command.gif" alt="Grindstone-Command" border="0">
+  
+    <img src="https://i.ibb.co/PNTX8Mn/Cartography-Command.gif" alt="Cartography-Command" border="0">
+  
+    <img src="https://i.ibb.co/xMGkJMW/Workbench-Command.gif" alt="Workbench-Command" border="0">
+  
+    <img src="https://i.ibb.co/R3pRmQq/Anvil-Command.gif" alt="Anvil-Command" border="0">
+  </p> 
+
+</details>
+
+Specially, custom aliases can be modified for each command inside [***config.yml***](https://github.com/knighthat/NoobHelper/blob/master/config.yml)
+
+<p align="center">
+  <img src="https://i.ibb.co/ZGRt4yW/Custom-Aliases-GUIShortcuts.png" alt="Custom-Aliases-GUIShortcuts" border="0">
+</p>
+
+[Reload command](https://github.com/knighthat/NoobHelper/wiki/Available-commands#reload) will update the aliases **BUT** restarting server is **RECOMMENDED** 
