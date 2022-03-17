@@ -13,10 +13,12 @@
    - [Equipment Reload](https://github.com/knighthat/NoobHelper/wiki/Included-Features#equipment-reload)
    - [Trash Bin](https://github.com/knighthat/NoobHelper/wiki/Included-Features#trash-bin)
    - [Death Chest](https://github.com/knighthat/NoobHelper/wiki/Included-Features#death-chest)
-5. [Commands](https://github.com/knighthat/NoobHelper/wiki/COMMANDS)
+   - [GUI shortcuts](https://github.com/knighthat/NoobHelper/wiki/Included-Features#gui-shortcuts)
+5. [Commands](https://github.com/knighthat/NoobHelper/wiki/Available-commands)
    - [reload](https://github.com/knighthat/NoobHelper/wiki/Available-commands#reload)
    - [lostitems](https://github.com/knighthat/NoobHelper/wiki/Available-commands#lostitems)
    - [deletechest](https://github.com/knighthat/NoobHelper/wiki/Available-commands#deletechest)
+   - [GUI shortcuts](https://github.com/knighthat/NoobHelper/wiki/Included-Features#gui-shortcuts)
 6. [**Permissions**](https://github.com/knighthat/NoobHelper/wiki/Permissions)
 7. **Default files**
    - [config.yml](https://github.com/knighthat/NoobHelper/blob/master/config.yml)
